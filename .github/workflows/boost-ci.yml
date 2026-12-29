@@ -202,8 +202,8 @@ jobs:
           mv wear/build/outputs/apk/full/release/*.apk boost-wear-${VERSION}.apk
 
       - name: Upload APKs as Artifacts
-     uses: actions/upload-artifact@v4
-     with:
+       uses: actions/upload-artifact@v4
+       with:
        name: boost-apks-${{ env.VERSION }}
        path: |
          boost-${{ env.VERSION }}.apk
